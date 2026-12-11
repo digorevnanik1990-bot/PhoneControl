@@ -82,12 +82,12 @@ class MainActivity : Activity() {
    text = "ПОДКЛЮЧИТЬ FIREBASE"
    isAllCaps = false
   }
-  box.addView(connect, LinearLayout.LayoutParams(-1, 56).apply { topMargin = 18 })
+  box.addView(connect, LinearLayout.LayoutParams(-1, (56 * resources.displayMetrics.density).toInt()).apply { topMargin = (18 * resources.displayMetrics.density).toInt() })
   val accessibility = Button(this).apply {
    text = "ВКЛЮЧИТЬ ACCESSIBILITY SERVICE"
    isAllCaps = false
   }
-  box.addView(accessibility, LinearLayout.LayoutParams(-1, 56).apply { topMargin = 10 })
+  box.addView(accessibility, LinearLayout.LayoutParams(-1, (56 * resources.displayMetrics.density).toInt()).apply { topMargin = (10 * resources.displayMetrics.density).toInt() })
   box.addView(status)
 
   connect.setOnClickListener {
