@@ -142,7 +142,7 @@ class MainActivity : Activity() {
    startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
   }
   val scroll = ScrollView(this).apply {
-   fillViewport = true
+   isFillViewport = true
    setBackgroundColor(Color.rgb(8, 13, 24))
    addView(box)
   }
