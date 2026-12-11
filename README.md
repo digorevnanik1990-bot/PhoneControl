@@ -1,5 +1,2 @@
 # PhoneControl
-
-Android companion and web remote for controlling your own Android phone over Wi-Fi through Firebase Realtime Database.
-
-Project archive: see the PhoneControl-project.zip shared in the ChatGPT conversation. This repository README is a connection test and does not mean the APK has been built.
+Android companion + Firebase web remote. Build: GitHub Actions → Build Android APK → Run workflow. Configure Firebase Email/Password auth, apply database.rules.json, then use the same account on both devices. Power command opens Android's system power menu; it cannot silently power off a normal Android device.
