@@ -1,0 +1,6 @@
+<resources><style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+    <item name="colorAccent">#55C8FF</item>
+    <item name="android:fontFamily">sans</item>
+    <item name="android:statusBarColor">#090D18</item>
+    <item name="android:navigationBarColor">#090D18</item>
+</style></resources>
